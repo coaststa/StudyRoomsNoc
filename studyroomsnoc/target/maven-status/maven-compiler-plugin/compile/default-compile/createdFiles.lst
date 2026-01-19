@@ -1,0 +1,11 @@
+gr\kostas\studyroomsnoc\web\rest\EmailResource.class
+gr\kostas\studyroomsnoc\core\impl\JMSEmailService.class
+gr\kostas\studyroomsnoc\config\RestClientConfig.class
+gr\kostas\studyroomsnoc\StudyRoomsNocApplication.class
+gr\kostas\studyroomsnoc\core\EmailService.class
+gr\kostas\studyroomsnoc\core\impl\MockEmailService.class
+gr\kostas\studyroomsnoc\config\EmailServiceSelector.class
+gr\kostas\studyroomsnoc\config\JMLProperties.class
+gr\kostas\studyroomsnoc\web\rest\model\SendEmailRequest.class
+gr\kostas\studyroomsnoc\config\OpenApiConfig.class
+gr\kostas\studyroomsnoc\core\package-info.class

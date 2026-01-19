@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: Study Rooms NOC service
+  cache:
+    type: caffeine
+    caffeine:
+      spec: expireAfterWrite=10m
+
+server:
+  port: 8081
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+

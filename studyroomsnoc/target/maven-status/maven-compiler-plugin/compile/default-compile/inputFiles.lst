@@ -1,0 +1,11 @@
+D:\studyroomsnoc\src\main\java\gr\kostas\studyroomsnoc\config\EmailServiceSelector.java
+D:\studyroomsnoc\src\main\java\gr\kostas\studyroomsnoc\config\JMLProperties.java
+D:\studyroomsnoc\src\main\java\gr\kostas\studyroomsnoc\config\OpenApiConfig.java
+D:\studyroomsnoc\src\main\java\gr\kostas\studyroomsnoc\config\RestClientConfig.java
+D:\studyroomsnoc\src\main\java\gr\kostas\studyroomsnoc\core\EmailService.java
+D:\studyroomsnoc\src\main\java\gr\kostas\studyroomsnoc\core\impl\JMSEmailService.java
+D:\studyroomsnoc\src\main\java\gr\kostas\studyroomsnoc\core\impl\MockEmailService.java
+D:\studyroomsnoc\src\main\java\gr\kostas\studyroomsnoc\core\package-info.java
+D:\studyroomsnoc\src\main\java\gr\kostas\studyroomsnoc\StudyRoomsNocApplication.java
+D:\studyroomsnoc\src\main\java\gr\kostas\studyroomsnoc\web\rest\EmailResource.java
+D:\studyroomsnoc\src\main\java\gr\kostas\studyroomsnoc\web\rest\model\SendEmailRequest.java
